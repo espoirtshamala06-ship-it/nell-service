@@ -1,0 +1,127 @@
+index.html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Nell Service | Salon de Coiffure</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background-color: #000;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero {
+            background-color: #c9a227;
+            padding: 60px 20px;
+            text-align: center;
+            color: black;
+        }
+
+        .section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .services {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            flex: 1;
+            min-width: 250px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background-color: #000;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        button {
+            background-color: black;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #333;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>NELL SERVICE</h1>
+    <p>Salon de coiffure & soins capillaires</p>
+    <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="accueil">
+    <h2>Révélez votre style</h2>
+    <p>Coiffures modernes – Soins – Professionnalisme</p>
+    <button>Prendre rendez-vous</button>
+</section>
+
+<section class="section" id="services">
+    <h2>Nos services</h2>
+    <div class="services">
+        <div class="card">
+            <h3>💇‍♂️ Coupe Homme</h3>
+            <p>Coupes modernes et classiques.</p>
+        </div>
+        <div class="card">
+            <h3>💇‍♀️ Coiffure Femme</h3>
+            <p>Tresses, brushing, lissage.</p>
+        </div>
+        <div class="card">
+            <h3>🧴 Soins capillaires</h3>
+            <p>Traitements et entretien des cheveux.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="contact">
+    <h2>Contact</h2>
+    <p>📍 Lubumbashi</p>
+    <p>📞 +243 XXX XXX XXX</p>
+    <p>📧 nellservice@gmail.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Nell Service – Tous droits réservés</p>
+</footer>
+
+</body>
+</html>
